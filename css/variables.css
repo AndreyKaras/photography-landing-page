@@ -1,0 +1,37 @@
+:root {
+
+    /* Layout */
+    --container-width: 1180px;
+    --container-padding: 24px;
+
+    /* Colors */
+    --bg: #f6f4ef;
+    --bg-alt: #f3efe8;
+    --surface: #ffffff;
+    --surface-soft: #fcfaf7;
+    --surface-muted: #ede7df;
+    --text: #191612;
+    --muted: #6b6157;
+    --accent: #8f7554;
+    --accent-strong: #3a2b1f;
+    --accent-soft: #d7bfa5;
+    --border: rgba(117, 98, 79, 0.16);
+    --shadow: 0 34px 95px rgba(33, 27, 19, 0.08);
+
+    /* Typography */
+    --font: "Sora", "Plus Jakarta Sans", sans-serif;
+
+    --h1: clamp(48px, 6vw, 80px);
+    --h2: clamp(34px, 4vw, 50px);
+    --h3: clamp(24px, 2.2vw, 30px);
+    --text-size: 16px;
+
+    /* Spacing */
+    --section: clamp(72px, 8vw, 120px);
+
+    /* UI */
+    --radius: 32px;
+    --transition: 0.32s ease;
+    --shadow-soft: 0 18px 48px rgba(33, 27, 19, 0.08);
+
+}
